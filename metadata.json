@@ -1,0 +1,7 @@
+{
+  "name": "SpeechStudio AI - Text to Speech & API",
+  "description": "Premium Text to Audio generation platform with studio-grade voices, real-time waveform visualizer, and developer API documentation.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
